@@ -4,17 +4,20 @@ home: y
 heading-img: images/mainHeader2.jpg
 ---
 
-## About {.anchor-link}
+<!-- commented out on 12/03/2026 -->
+<!-- ## About {.anchor-link} -->
 
-</br>
+<!-- </br> -->
 
 
 <!-- <img class="avatar" src="images/avatar.jpg" alt="Avatar"> -->
-<div class="center-container">
-  <img class="avatar" src="images/avatar.jpg" alt="Avatar">
-</div>
+<!-- <div class="center-container"> -->
+  <!-- <img class="avatar" src="images/avatar.jpg" alt="Avatar"> -->
+<!-- </div> -->
 
-### Kevin Chen
+<!-- ### Kevin Chen -->
+<!-- commented out on 12/03/2026 -->
+
 
 <!-- Recent MS CS graduate from **Georgia Tech** 🐝  -->
 
