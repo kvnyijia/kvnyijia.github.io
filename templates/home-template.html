@@ -1,12 +1,8 @@
 <article>
     <!-- <img class="avatar" src="images/avatar.jpg" alt="Avatar"> -->
 
-    <h2 id="projects" class="anchor-link">Projects</h2>
-    $partial("templates/project-template.html")$
-
-    <h2 id="articles" class="anchor-link">Articles</h2>
-    </br>
-    <p>There is no articles now!</p>
+    <h2 id="articles" class="anchor-link">Recent Posts</h2>
+    <p>There is no posts now!</p>
 
 $for(posts)$
     <div class="preview-flex-container">
@@ -31,7 +27,13 @@ $for(posts)$
     $sep$<hr>
 $endfor$
     </br>
+    </br>
+    </br>
 
+    <h2 id="projects" class="anchor-link">Projects</h2>
+    $partial("templates/project-template.html")$
+
+    <!-- the belowe used to be about section in the home page, see home.md -->
     $body$
 
     <!-- <h2 id="contact" class="anchor-link">Contact</h2> -->
