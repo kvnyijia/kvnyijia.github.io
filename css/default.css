@@ -75,6 +75,8 @@ nav a.icon {
   padding: 0;
   text-align: center;
   position: fixed;
+  top: 0; /* better to have this when position: fixed; */
+  left: 0; /* better to have this when position: fixed; */
   /* top: var(--header-heigh); */
   z-index: 1;
   background-size: 100%;
